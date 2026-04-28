@@ -1,0 +1,16 @@
+{
+  "name": "sims-complete-system",
+  "version": "1.0.0",
+  "description": "Complete Stock Inventory Management System",
+  "scripts": {
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "setup": "npm run install:all",
+    "test:backend": "cd backend && node test_api.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
